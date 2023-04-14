@@ -25,7 +25,7 @@ curl https://api.statsugiri.gg/team/8fd79d4b-7767-4597-b59d-8fdc927f4bae
 # > }
 ```
 
-# ## `GET /teams/{format}/{date}`
+## `GET /teams/{format}/{date}`
 ```bash
 curl https://api.statsugiri.gg/teams/gen9vgc2023regulationc/2023-04-14
 
