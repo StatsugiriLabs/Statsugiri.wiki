@@ -1,5 +1,8 @@
 The Statsugiri PS Teams API is provided for free for other developers to easily develop on top of it. It can be reached at `https://api.statsugiri.gg/` as the endpoint.
 
+## Shortcuts
+- [`GET /team/{team_id}`](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage#get-teamteam_id)
+
 ## `GET /team/{team_id}`
 ```bash
 curl https://api.statsugiri.gg/team/8fd79d4b-7767-4597-b59d-8fdc927f4bae
