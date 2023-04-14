@@ -1,9 +1,7 @@
 ### Overview
-- About Statsugiri
+- PS Ingestion Architecture
+- PS Teams Service Architecture
 
 ### Usage
 - PS Teams API
 
-### Architecture
-- PS Ingestion Pipeline
-- PS Teams Service
