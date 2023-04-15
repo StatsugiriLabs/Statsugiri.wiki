@@ -1,8 +1,6 @@
 ## Architecture
-![PsIngestionDesign](https://user-images.githubusercontent.com/35093968/232256612-7d28b23d-3d53-4431-a7e6-72c0efb728e6.png)
+![PsTeamsServiceArchitecture](https://user-images.githubusercontent.com/35093968/232257974-b96bb74e-f967-4a6e-a024-ecc90fddccbb.png)
 
-For further technical details, please reference this blog [post](https://kelvinkoon.dev/posts/state-machines-pipelines-pokemon/).
+Post coming soon...
 
-The PS Ingestion pipeline retrieves and stores teams daily from Pokémon Showdown. The teams are stored in DynamoDB to be used by other services, such as the `PsTeamsService`. Due to Twitter API [policy changes](https://twitter.com/TwitterDev/status/1621026986784337922), [@OrderUpTeamsBot](https://twitter.com/OrderUpTeamsBot) and the `PsTeamTwitterWriterLambda` have been deprecated.
-
-To perform PS team ingestion, the pipeline is comprised of extraction, transform, and write states. The extraction state retrieves the users and replays for the requested format. The transform state parses replays for the user teams. The write state stores the information into storage. The pipeline is orchestrated through AWS Step Functions and scheduled through an EventBridge cron job. S3 buckets are used as intermediary stores to bypass the Step Functions 256 KB payload limit.
+The PS Teams Service is responsible for serving data from the [PS Ingestion](https://github.com/Statsugiri/Statsugiri/wiki/PS-Ingestion-Architecture) pipeline.
