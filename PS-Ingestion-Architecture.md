@@ -7,4 +7,4 @@ The PS Ingestion pipeline retrieves and stores teams daily from Pokémon Showdow
 
 To perform PS team ingestion, the pipeline is comprised of extraction, transform, and write states. The extraction state retrieves the users and replays for the requested format. The transform state parses replays for the user teams. The write state stores the information into storage. The pipeline is orchestrated through AWS Step Functions and scheduled through an EventBridge cron job. S3 buckets are used as intermediary stores to bypass the Step Functions 256 KB payload limit.
 
-Please see the Statsugiri Wiki to deploy the `PsIngestionStack`.
+Please see the StatsugiriInfra Wiki to deploy the `PsIngestionStack`.
