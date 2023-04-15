@@ -1,5 +1,5 @@
 ### Overview
-- PS Ingestion Architecture
+- [PS Ingestion Architecture](https://github.com/Statsugiri/Statsugiri/wiki/PS-Ingestion-Architecture)
 - PS Teams Service Architecture
 
 ### Usage
