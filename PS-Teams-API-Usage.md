@@ -3,7 +3,7 @@ The Statsugiri PS Teams API is provided for free for other developers to easily 
 ## Shortcuts
 - [`GET /team/{team_id}`](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage#get-teamteam_id)
 - [`GET /teams/{format}/{date}`](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage#get-teamsformatdate)
-- [`GET /teams/{format}/today}`](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage#get-teamsformattoday)
+- [`GET /teams/{format}/today`](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage#get-teamsformattoday)
 
 ## `GET /team/{team_id}`
 ```bash
