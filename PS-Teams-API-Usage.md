@@ -2,7 +2,8 @@ The Statsugiri PS Teams API is provided for free for other developers to easily 
 
 ## Shortcuts
 - [`GET /team/{team_id}`](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage#get-teamteam_id)
-- [`GET /teams/{format}/date}`](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage#get-teamsformatdate)
+- [`GET /teams/{format}/{date}`](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage#get-teamsformatdate)
+- [`GET /teams/{format}/today}`](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage#get-teamsformattoday)
 
 ## `GET /team/{team_id}`
 ```bash
@@ -71,3 +72,15 @@ curl https://api.statsugiri.gg/teams/gen9vgc2023regulationc/2023-04-14
 # >   ]
 # > }
 ```
+
+## `GET /teams/{format}/today`
+```bash
+curl https://api.statsugiri.gg/teams/gen9vgc2023regulationc/today
+
+# 200 OK
+# > {
+# >   "num_teams": 100,
+# >   "format_id": "gen9vgc2023regulationc",
+# >   "snapshot_date": <CURRENT_DATE_UTC>
+# >   "teams": [...]
+# > }
