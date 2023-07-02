@@ -30,6 +30,20 @@ curl https://api.statsugiri.gg/team/8fd79d4b-7767-4597-b59d-8fdc927f4bae
 # > }
 ```
 
+## `GET /teams/{format}/today`
+`today` represents the UTC date 2 hours to provide buffer for the data pipeline scheduling.
+```bash
+curl https://api.statsugiri.gg/teams/gen9vgc2023regulationc/today
+
+# 200 OK
+# > {
+# >   "num_teams": 100,
+# >   "format_id": "gen9vgc2023regulationc",
+# >   "snapshot_date": <CURRENT_DATE_UTC>
+# >   "teams": [...]
+# > }
+```
+
 ## `GET /teams/{format}/{date}`
 ```bash
 curl https://api.statsugiri.gg/teams/gen9vgc2023regulationc/2023-04-14
@@ -73,14 +87,17 @@ curl https://api.statsugiri.gg/teams/gen9vgc2023regulationc/2023-04-14
 # > }
 ```
 
-## `GET /teams/{format}/today`
+### Query Parameters
+
+#### Filtering by Pokémon
+Filter for Pokémon with `pkmn` query parameters. Filter by up to 6 Pokémon (ie. `?pkmn=arcanine&pkmn2=amoonguss&pkmn3=palafin`).
 ```bash
-curl https://api.statsugiri.gg/teams/gen9vgc2023regulationc/today
+curl https://api.statsugiri.gg/teams/gen9vgc2023regulationc/today?pkmn=amoonguss
 
 # 200 OK
 # > {
-# >   "num_teams": 100,
+# >   "num_teams": 26,
 # >   "format_id": "gen9vgc2023regulationc",
 # >   "snapshot_date": <CURRENT_DATE_UTC>
-# >   "teams": [...]
+# >   "teams": [...] # teams featuring Amoonguss
 # > }
