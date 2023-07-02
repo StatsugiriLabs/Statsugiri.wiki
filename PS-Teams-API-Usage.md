@@ -4,6 +4,7 @@ The Statsugiri PS Teams API is provided for free for other developers to easily 
 - [`GET /team/{team_id}`](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage#get-teamteam_id)
 - [`GET /teams/{format}/{date}`](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage#get-teamsformatdate)
 - [`GET /teams/{format}/today`](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage#get-teamsformattoday)
+- [Query Parameters](https://github.com/StatsugiriLabs/Statsugiri/wiki/PS-Teams-API-Usage#query-parameters)
 
 ## `GET /team/{team_id}`
 ```bash
