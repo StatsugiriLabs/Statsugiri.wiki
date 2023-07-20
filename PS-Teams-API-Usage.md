@@ -32,7 +32,7 @@ curl https://api.statsugiri.gg/team/8fd79d4b-7767-4597-b59d-8fdc927f4bae
 ```
 
 ## `GET /teams/{format}/today`
-`today` represents the UTC date 2 hours to provide buffer for the data pipeline scheduling.
+`today` represents the UTC date 2 hours ahead to provide buffer for the data pipeline scheduling.
 ```bash
 curl https://api.statsugiri.gg/teams/gen9vgc2023regulationc/today
 
