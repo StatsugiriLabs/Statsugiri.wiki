@@ -6,7 +6,7 @@ A backfill may be required if the ingestion pipeline did not run for a specific 
 2. To backfill a specific snapshot date, go into the AWS console and access [Step Functions](https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html). Start a new execution of the `PsIngestionStateMachine` with the following input.
 ```
 {
-  "format": "gen9vgc2023regulationc",
+  "format": "gen9vgc2023regulationd",
   "snapshot_date": "2023-01-01"
 }
 ```
