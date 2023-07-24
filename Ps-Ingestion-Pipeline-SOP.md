@@ -1,4 +1,4 @@
-## PsTeamIngestion Pipeline SOP
+## Ps Ingestion Pipeline SOP
 
 ### Ingestion Data Clean-up and Backfill 
 A backfill may be required if the ingestion pipeline did not run for a specific day or poor quality data is ingested (eg. due to timeouts from Pokémon Showdown).
