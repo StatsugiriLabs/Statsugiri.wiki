@@ -5,3 +5,5 @@
 ### Usage
 - [PS Teams API Usage](https://github.com/Statsugiri/Statsugiri/wiki/PS-Teams-API-Usage)
 
+### SOPs
+- [PS Ingestion SOP](https://github.com/StatsugiriLabs/Statsugiri/wiki/Ps-Ingestion-Pipeline-SOP)
